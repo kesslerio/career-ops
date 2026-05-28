@@ -269,8 +269,8 @@ When spawning headless workers for batch processing, use the appropriate command
 
 | CLI | Command |
 |-----|---------|
-| Claude Code | `claude -p "prompt"` |
-| Gemini CLI | `gemini -p "prompt"` |
+| Claude Code | Not supported through Claude OAuth print mode |
+| Agy CLI | `AI_MODEL=gemini-3.5-flash-high agy -p "prompt"` for deep evaluations; use `gemini-3.5-flash-medium` for routine summaries and `gemini-3.5-flash-minimal` for cleanup-only prompts |
 | Copilot CLI | `copilot -p "prompt"` |
 | Codex | `codex exec "prompt"` |
 | OpenCode | `opencode run "prompt"` |
